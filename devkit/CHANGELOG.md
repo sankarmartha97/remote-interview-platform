@@ -85,3 +85,44 @@ Created detailed implementation plans for both candidate projects. Each plan doc
 - Both projects reuse the existing signaling server and WebRTC logic with minimal changes
 - Both need Tailwind CSS installed first (fixes KI-001)
 - Waiting on user decision before starting implementation
+
+---
+
+### [2026-05-15] — Requirements & Technical Specification written for CodeCall
+
+**Type:** Docs
+
+**Files changed:**
+
+- `devkit/plans/SPEC_CODECALL.md` (created) — Full requirements and technical spec: 22 sections covering user stories, functional requirements (P0/P1/P2), non-functional requirements, system architecture, component specs, socket event specs, Piston API integration spec, UI layout spec, data models, state management design, security requirements, performance requirements, error handling, testing checklist, deployment requirements, acceptance criteria, out-of-scope V2 features, risks, and open questions
+
+**Summary:**
+Wrote a complete product and engineering specification for CodeCall covering all aspects from user personas and user stories through to technical implementation details, acceptance criteria, and explicit out-of-scope declarations. Document is implementation-ready — phases can begin directly from this spec.
+
+**Notes:**
+
+- 5 open questions (OQ-01 through OQ-05) need owner decisions before Phase 1 starts
+- Piston API chosen over Judge0 — no API key required, free, self-hostable
+- No database required for MVP — all data ephemeral per session
+- TURN server explicitly deferred to V2
+
+---
+
+### [2026-05-15] — Investment strategy and fundable product roadmap written
+
+**Type:** Docs
+
+**Files changed:**
+
+- `devkit/plans/INVESTMENT_STRATEGY.md` (created) — Full investment strategy: market opportunity ($4.5B TAM), competitive landscape, differentiation & moat strategy, business model (4 pricing tiers), 4-stage product roadmap (Demo → Pre-Seed → Seed → Series A), architecture evolution plan, AI feature roadmap (5 AI features with implementation detail), Supabase database schema, metrics to track from day 1 (PostHog), what NOT to build, 7 investment milestones, investor pitch Q&A, and week-by-week build order optimized for investor signal
+
+**Summary:**
+Designed a complete investment-ready strategy for CodeCall. The core thesis: reposition from "WebRTC demo" to "AI-native technical interview platform for SMBs" — targeting the gap CoderPad ($500/month, enterprise-heavy) leaves open. AI scorecard generation is the key differentiator to build at Stage 1. PLG via viral link sharing is the growth engine.
+
+**Notes:**
+
+- Supabase chosen for DB (Postgres + Auth + Realtime in one, free tier covers early growth)
+- AI features powered by Claude API (claude-opus-4-7)
+- Pre-seed milestone: $2K MRR + 10 paying teams (target Month 4–5)
+- Seed milestone: $20K MRR + 100 paying teams (target Month 9–12)
+- LiveKit SFU needed at Stage 3 when panel interviews (3+ people) required
