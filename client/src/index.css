@@ -1,0 +1,7 @@
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin: 0; padding: 0; background: #f7f7f8; }
+.app { padding: 18px; }
+.header { display:flex; gap:12px; align-items:center; margin-bottom:12px }
+.controls { display:flex; gap:8px; margin-top:8px }
+.grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+video { width:100%; border-radius:8px; background: black }
+.card { padding:8px; background:white; border-radius:8px; box-shadow: 0 1px 4px rgba(0,0,0,0.06) }
